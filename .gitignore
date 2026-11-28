@@ -1,0 +1,9 @@
+# Working files (not part of the site)
+assets/originals/
+assets/rename-log.csv
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
