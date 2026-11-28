@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuance | Makeup for every skin tone</title>
+  <meta name="description" content="Complexion and colour made to match every skin tone. Find your shade in three steps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="assets/images/hero-water-face.jpg" alt="Woman splashing water on her fresh, bare skin">
+      </div>
+      <div class="hero-copy">
+        <h1 id="hero-title">Skin first,<br>then colour</h1>
+        <p>Complexion and colour made to match every skin tone, from fair to deep.</p>
+        <div class="hero-actions">
+          <a class="btn" href="category.html">Shop now</a>
+          <a class="btn ghost" href="match.html">Find your match</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Shop by category (overlaps the hero) -->
+    <section class="categories" aria-labelledby="cat-title">
+      <div class="wrap">
+        <div class="categories-panel">
+          <div class="section-head">
+            <h2 class="section-title" id="cat-title">Shop by category</h2>
+          </div>
+          <div class="carousel categories-carousel" data-carousel="categories">
+            <button class="carousel-arrow prev" data-prev aria-label="Previous categories"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="carousel-track" data-track></div>
+            <button class="carousel-arrow next" data-next aria-label="Next categories"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Find your match -->
+    <section class="section">
+      <div class="wrap">
+        <div class="match-feature">
+          <div class="media">
+            <img src="assets/images/match-three-lines.jpg" alt="Three foundation swatches painted across a woman's cheek" loading="lazy">
+          </div>
+          <div class="copy">
+            <span class="kicker">Find your</span>
+            <h2>Match</h2>
+            <div class="spectrum" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <p>Find your best shade, plus the complexion and colour picks made for your skin tone.</p>
+            <ol class="match-steps">
+              <li>Pick your skin tone</li>
+              <li>Choose your undertone</li>
+              <li>Get your shade</li>
+            </ol>
+            <div><a class="btn" href="match.html">Match me</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Best sellers / new arrivals -->
+    <section class="section featured">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="tabs" role="tablist" aria-label="Featured products">
+            <button class="tab" role="tab" data-tab="best" aria-selected="true">Best sellers</button>
+            <button class="tab" role="tab" data-tab="new" aria-selected="false">New arrivals</button>
+          </div>
+          <a class="btn ghost" href="category.html">Shop all</a>
+        </div>
+        <div class="carousel products-carousel" data-carousel="products">
+            <button class="carousel-arrow prev" data-prev aria-label="Previous products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="carousel-track" data-track role="tabpanel"></div>
+            <button class="carousel-arrow next" data-next aria-label="Next products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Customer reviews -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="reviews-title">Customer reviews</h2>
+        </div>
+        <div class="carousel reviews-carousel" data-carousel="reviews">
+            <button class="carousel-arrow prev" data-prev aria-label="Previous reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="carousel-track" data-track></div>
+            <button class="carousel-arrow next" data-next aria-label="Next reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
