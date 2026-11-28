@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | Nuance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="product">
+  <header id="site-header"></header>
+
+  <main class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb" data-breadcrumb></nav>
+
+    <section class="product">
+      <div class="thumbs" data-thumbs></div>
+      <div class="main-image" data-main-image></div>
+
+      <div class="product-info">
+        <h1 data-name></h1>
+        <div class="sub"><span data-size></span><span data-rating></span></div>
+        <p data-description style="color:var(--mink)"></p>
+        <div class="price" data-price></div>
+        <div data-shades style="display:grid;gap:12px"></div>
+        <div class="buy-row">
+          <div class="qty">
+            <button data-minus aria-label="Decrease quantity">−</button>
+            <output data-qty aria-live="polite">1</output>
+            <button data-plus aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn" data-add>Add to cart</button>
+        </div>
+        <p class="match-warning" data-match-warning role="status"></p>
+        <div class="accordion">
+          <details><summary>Ingredients</summary><div class="content">Aqua, dimethicone, glycerin, iron oxides, titanium dioxide, tocopherol. Placeholder list — replace with the real ingredients.</div></details>
+          <details><summary>Find your shade</summary><div class="content" data-find-shade></div></details>
+          <details><summary>How to apply</summary><div class="content">Apply a small amount where you need coverage, then blend outwards with a damp sponge or brush. Build in thin layers.</div></details>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-bottom:96px">
+      <div class="section-head"><h2 class="section-title" style="font-size:clamp(36px,4vw,56px)">You may also like</h2></div>
+      <div class="product-grid" data-related></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
