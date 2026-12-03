@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find your match | Nuance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="match">
+  <header id="site-header"></header>
+
+  <main class="wrap" style="padding-bottom:110px">
+    <div class="match-hero">
+      <h1>Meet your match</h1>
+      <p>Pick the face closest to yours to start.</p>
+      <button class="text-btn clear-match" data-clear-match hidden>Clear my match</button>
+    </div>
+
+    <ol class="progress" aria-label="Steps">
+      <li class="active"><span>1</span>Skin tone</li>
+      <li><span>2</span>Undertone</li>
+      <li><span>3</span>Your shade</li>
+    </ol>
+
+    <section aria-label="Select your skin tone">
+      <div class="tone-grid" role="radiogroup" aria-label="Skin tone" data-tones></div>
+    </section>
+
+    <section class="undertone" data-undertone aria-labelledby="under-title">
+      <h2 id="under-title">What's your undertone?</h2>
+      <p>Look at the veins on your wrist. Blue or purple means cool, green means warm, a mix means neutral.</p>
+      <div class="chips">
+        <button class="chip" data-under="cool" aria-pressed="false">Cool</button>
+        <button class="chip" data-under="neutral" aria-pressed="false">Neutral</button>
+        <button class="chip" data-under="warm" aria-pressed="false">Warm</button>
+      </div>
+    </section>
+
+    <section class="match-results" data-results aria-label="Your recommendations">
+      <div class="match-summary" data-summary></div>
+
+      <div class="section-head">
+        <h2 class="section-title" style="font-size:clamp(34px,4vw,52px)">Complexion in your shade</h2>
+        <button class="btn" data-add-all>Add all in my shade</button>
+      </div>
+      <div class="product-grid" data-complexion style="margin-bottom:72px"></div>
+
+      <div class="section-head">
+        <h2 class="section-title" style="font-size:clamp(34px,4vw,52px)">Colour picks for you</h2>
+      </div>
+      <div class="product-grid" data-colour></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
